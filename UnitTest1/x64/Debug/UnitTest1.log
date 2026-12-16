@@ -1,0 +1,8 @@
+﻿  UnitTest1.cpp
+C:\Users\mihag\source\repos\pr6.1\pr6.1\pr6.1.cpp(43,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\mihag\source\repos\pr6.1\UnitTest1\UnitTest1.cpp(15,14): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+  UnitTest1.vcxproj -> C:\Users\mihag\source\repos\pr6.1\x64\Debug\UnitTest1.dll
